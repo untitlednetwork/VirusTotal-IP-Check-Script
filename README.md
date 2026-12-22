@@ -6,7 +6,7 @@ This is what I would consider to be my first side quest since starting the Log(N
 Before running this script, you first will need to set up an account with VirusTotal and acquire an API key to be used in the script.
 - https://www.youtube.com/watch?v=A9IuAOY7KB0
 
-# KQL Query
+# [KQL Query](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/PullRemoteIPs.kql)
 I ran this KQL query to to determine which IP addresses were either attempting to or successfully logging into my honeypot. Export the results of the query into a CSV file and save it in the same directory where you want to run the script.
 
 # CSV Output
