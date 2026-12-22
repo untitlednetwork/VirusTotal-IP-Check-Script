@@ -1,0 +1,10 @@
+// Virtual Machine Logons
+let MyDevice = "your-vm-name"; // MDE Truncates/cuts off the device name
+let ServerVulnerableDateTime = todatetime("2026-12-20T20:47:38.8634742Z");
+DeviceLogonEvents
+| where TimeGenerated > ServerVulnerableDateTime
+| where DeviceName == MyDevice
+| where AccountName in~ ("administrator", "guest")
+| project TimeGenerated, RemoteIP, AccountName, DeviceName, ActionType, LogonType
+| sort by TimeGenerated desc
+| distinct RemoteIP
