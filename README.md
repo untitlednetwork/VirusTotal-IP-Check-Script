@@ -15,12 +15,12 @@ I ran this KQL query to to determine which IP addresses were either attempting t
 # [CSV Export](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/remoteIPs.csv)
 
 # [Script](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/check_ip_addresses.py)
-The only change you will need to make to the script is replacing "API_KEY" with your actual API key (Line 13).
+I inputted a prompt into ChatGPT that said something to the effect of "create a script that will check if a list of IPs in a .csv file are considered malicious by VirusTotal". The resulting script is linked directly above. The only change you will need to make to the script is replacing "API_KEY" with your actual API key (Line 13).
 
 To run the script, make sure the python script is in the same directory as your CSV export.
 - Command to run the script: *python3 ./check_ip_addresses.py*
 
-# [Output CSV File](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/remoteIPs.csv)
+# [Output CSV File](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/IP_Reputation_Report.csv)
 After running the script, the resulting script will include detailed information about the reputations of the IPs, including:
 - The number of vendors who reported it as malicious, Suspicious, Harmless and Undetected.
 - the country of origin.
