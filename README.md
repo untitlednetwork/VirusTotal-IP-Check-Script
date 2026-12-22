@@ -9,9 +9,10 @@ Before running this script, you first will need to set up an account with VirusT
 # [KQL Query](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/PullRemoteIPs.kql)
 I ran this KQL query to to determine which IP addresses were either attempting to or successfully logging into my honeypot. Export the results of the query into a CSV file and save it in the same directory where you want to run the script.
 
-# [CSV Export](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/PullRemoteIPs.kql)
+# [CSV Export](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/remoteIPs.csv)
 
 # Script
+
 
 # Output CSV File
 
