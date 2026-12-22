@@ -1,0 +1,4 @@
+IP,Classification,Malicious,Suspicious,Harmless,Undetected,Reputation,Country,ASN,Organization,VirusTotal_URL,Error
+123.49.4.211,Reported Malicious,1,0,54,37,0,BD,17494,Telecom Operator & Internet Service Provider as well,https://www.virustotal.com/gui/ip-address/123.49.4.211,
+42.96.18.5,Reported Malicious,3,3,52,34,-1,VN,131423,Branch of Long Van System Solution JSC - Hanoi,https://www.virustotal.com/gui/ip-address/42.96.18.5,
+5.141.26.194,Reported Malicious,4,0,55,33,-1,RU,12389,Rostelecom,https://www.virustotal.com/gui/ip-address/5.141.26.194,
