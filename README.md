@@ -15,7 +15,15 @@ I ran this KQL query to to determine which IP addresses were either attempting t
 # [CSV Export](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/remoteIPs.csv)
 
 # [Script](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/check_ip_addresses.py)
-The only change you will need to make to the script is
+The only change you will need to make to the script is replacing "API_KEY" with your actual API key (Line 13).
 
-# Output CSV File
+To run the script, make sure the python script is in the same directory as your CSV export.
+- Command to run the script: *python3 ./check_ip_addresses.py*
 
+# [Output CSV File](https://github.com/untitlednetwork/VirusTotal-IP-Check-Script/blob/main/remoteIPs.csv)
+After running the script, the resulting script will include detailed information about the reputations of the IPs, including:
+- The number of vendors who reported it as malicious, Suspicious, Harmless and Undetected.
+- the country of origin.
+- The autonomous system number (ASN).
+- The associated organization.
+- A link to the VirusTotal Webpage for the IP.
